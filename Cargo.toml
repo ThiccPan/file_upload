@@ -1,0 +1,10 @@
+[package]
+name = "file_upload"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axum = { version = "0.8.4", features = ["multipart"] }
+mime = "0.3.17"
+tokio = { version = "1.45.1", features = ["fs", "io-std", "io-util", "macros", "rt-multi-thread"] }
+uuid = { version = "1.17.0", features = ["v4"] }
